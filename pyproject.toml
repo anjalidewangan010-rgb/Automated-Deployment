@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deployflow"
+version = "1.0.0"
+description = "Python-based GitOps delivery platform for a project showcase portfolio"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Anjali Dewangan" }]
+keywords = ["gitops", "devops", "kubernetes", "argo-cd", "portfolio", "ci-cd"]
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn[standard]>=0.30,<1.0",
+  "jinja2>=3.1,<4.0",
+  "PyYAML>=6.0,<7.0",
+  "rich>=13.7,<15.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0,<10.0",
+  "httpx>=0.27,<1.0",
+]
+
+[project.scripts]
+deployflow = "deployflow.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["deployflow*"]
+
+[tool.setuptools.package-data]
+deployflow = ["templates/*.html", "static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

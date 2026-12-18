@@ -1,0 +1,16 @@
+.git
+.github
+.deployflow
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+tests
+docs
+deploy/terraform
+deploy/k8s
+deploy/argocd
+README.md
+azure-pipelines.yml

@@ -1,0 +1,785 @@
+{
+  "last_seq": 62,
+  "events": [
+    {
+      "seq": 1,
+      "id": "evt_5f8322fed3",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261030.1 started (CI) for f8dbd63",
+      "actor": "cli",
+      "at": "2026-10-30T21:29:32Z",
+      "data": {
+        "build_id": "20261030.1",
+        "mode": "ci",
+        "sha": "f8dbd630c00fd531d122f715f96731570e8a4f46"
+      }
+    },
+    {
+      "seq": 2,
+      "id": "evt_63e7af23dd",
+      "type": "image.pushed",
+      "message": "Published 20261030.1-f8dbd63 (sha256:f4f6ca3bb3c5…)",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:29:32Z",
+      "data": {
+        "tag": "20261030.1-f8dbd63",
+        "digest": "sha256:f4f6ca3bb3c5ded2bc42a39e50162bcf98e38417a2ad19af5c8d1da8f3511d6b"
+      }
+    },
+    {
+      "seq": 3,
+      "id": "evt_2b4a5bcf7f",
+      "type": "manifest.promoted",
+      "message": "Manifest df51e90 promotes 20261030.1-f8dbd63",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:29:32Z",
+      "data": {
+        "commit": "df51e900c2105e4cd52f25c4a768302a47dacb20",
+        "tag": "20261030.1-f8dbd63"
+      }
+    },
+    {
+      "seq": 4,
+      "id": "evt_ab1d6552cb",
+      "type": "sync.succeeded",
+      "message": "Synced df51e90 · 20261030.1-f8dbd63 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:29:33Z",
+      "data": {
+        "revision": "df51e900c2105e4cd52f25c4a768302a47dacb20",
+        "tag": "20261030.1-f8dbd63",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 5,
+      "id": "evt_5d4f38a874",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261030.1 succeeded · 20261030.1-f8dbd63 · 1.34 s",
+      "actor": "cli",
+      "at": "2026-10-30T21:29:33Z",
+      "data": {
+        "build_id": "20261030.1",
+        "tag": "20261030.1-f8dbd63",
+        "duration_ms": 1336.55
+      }
+    },
+    {
+      "seq": 6,
+      "id": "evt_bf8bb7fa76",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261030.2 started (CI) for f8dbd63",
+      "actor": "cli",
+      "at": "2026-10-30T21:29:38Z",
+      "data": {
+        "build_id": "20261030.2",
+        "mode": "ci",
+        "sha": "f8dbd630c00fd531d122f715f96731570e8a4f46"
+      }
+    },
+    {
+      "seq": 7,
+      "id": "evt_06c952e9f3",
+      "type": "image.pushed",
+      "message": "Published 20261030.2-f8dbd63 (sha256:6711dd4d531c…)",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:29:39Z",
+      "data": {
+        "tag": "20261030.2-f8dbd63",
+        "digest": "sha256:6711dd4d531ce40d93175cfe695247d01c9bcdc0a155fbc146f348e658601e7e"
+      }
+    },
+    {
+      "seq": 8,
+      "id": "evt_a39ed02991",
+      "type": "manifest.promoted",
+      "message": "Manifest e341c8c promotes 20261030.2-f8dbd63",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:29:39Z",
+      "data": {
+        "commit": "e341c8c14f428add3a640923ab9b61c6465d1852",
+        "tag": "20261030.2-f8dbd63"
+      }
+    },
+    {
+      "seq": 9,
+      "id": "evt_cba0f7760c",
+      "type": "sync.succeeded",
+      "message": "Synced e341c8c · 20261030.2-f8dbd63 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:29:39Z",
+      "data": {
+        "revision": "e341c8c14f428add3a640923ab9b61c6465d1852",
+        "tag": "20261030.2-f8dbd63",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 10,
+      "id": "evt_aac0cc801c",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261030.2 succeeded · 20261030.2-f8dbd63 · 1.45 s",
+      "actor": "cli",
+      "at": "2026-10-30T21:29:40Z",
+      "data": {
+        "build_id": "20261030.2",
+        "tag": "20261030.2-f8dbd63",
+        "duration_ms": 1448.76
+      }
+    },
+    {
+      "seq": 11,
+      "id": "evt_337ebf8d18",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261030.3 started (CI) for 0464540",
+      "actor": "dashboard",
+      "at": "2026-10-30T21:30:28Z",
+      "data": {
+        "build_id": "20261030.3",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 12,
+      "id": "evt_4fd26f9624",
+      "type": "image.pushed",
+      "message": "Published 20261030.3-0464540 (sha256:4317abdd8004…)",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:30:28Z",
+      "data": {
+        "tag": "20261030.3-0464540",
+        "digest": "sha256:4317abdd80044e9fed564f8774a1252804d2fe9b7fd22ba7d062d757d031a790"
+      }
+    },
+    {
+      "seq": 13,
+      "id": "evt_fdbde23910",
+      "type": "manifest.promoted",
+      "message": "Manifest f99e7a5 promotes 20261030.3-0464540",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:30:29Z",
+      "data": {
+        "commit": "f99e7a5fe0de543aa9be39d33b5f63c77b0db66a",
+        "tag": "20261030.3-0464540"
+      }
+    },
+    {
+      "seq": 14,
+      "id": "evt_584b176c6f",
+      "type": "sync.succeeded",
+      "message": "Synced f99e7a5 · 20261030.3-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:30:29Z",
+      "data": {
+        "revision": "f99e7a5fe0de543aa9be39d33b5f63c77b0db66a",
+        "tag": "20261030.3-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 15,
+      "id": "evt_23ecb61967",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261030.3 succeeded · 20261030.3-0464540 · 1.49 s",
+      "actor": "dashboard",
+      "at": "2026-10-30T21:30:29Z",
+      "data": {
+        "build_id": "20261030.3",
+        "tag": "20261030.3-0464540",
+        "duration_ms": 1493.65
+      }
+    },
+    {
+      "seq": 16,
+      "id": "evt_fcd68e4e91",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261030.4 started (CI) for 0464540",
+      "actor": "dashboard",
+      "at": "2026-10-30T21:45:38Z",
+      "data": {
+        "build_id": "20261030.4",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 17,
+      "id": "evt_240be46816",
+      "type": "image.pushed",
+      "message": "Published 20261030.4-0464540 (sha256:5f8ea8242a08…)",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:45:38Z",
+      "data": {
+        "tag": "20261030.4-0464540",
+        "digest": "sha256:5f8ea8242a08741b1a736c6c2049ee0ef4e5fbaab6439fcdbb7ed273bbb979f4"
+      }
+    },
+    {
+      "seq": 18,
+      "id": "evt_ca36698995",
+      "type": "manifest.promoted",
+      "message": "Manifest 6eeeec0 promotes 20261030.4-0464540",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:45:39Z",
+      "data": {
+        "commit": "6eeeec023ac500836f9ea839a4288ed6de15b14e",
+        "tag": "20261030.4-0464540"
+      }
+    },
+    {
+      "seq": 19,
+      "id": "evt_94a654dc8b",
+      "type": "sync.succeeded",
+      "message": "Synced 6eeeec0 · 20261030.4-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:45:39Z",
+      "data": {
+        "revision": "6eeeec023ac500836f9ea839a4288ed6de15b14e",
+        "tag": "20261030.4-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 20,
+      "id": "evt_46edae6f51",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261030.4 succeeded · 20261030.4-0464540 · 1.73 s",
+      "actor": "dashboard",
+      "at": "2026-10-30T21:45:39Z",
+      "data": {
+        "build_id": "20261030.4",
+        "tag": "20261030.4-0464540",
+        "duration_ms": 1730.84
+      }
+    },
+    {
+      "seq": 21,
+      "id": "evt_dfdfe53fe4",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261030.5 started (CI) for 0464540",
+      "actor": "demo",
+      "at": "2026-10-30T21:57:19Z",
+      "data": {
+        "build_id": "20261030.5",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 22,
+      "id": "evt_6d8248307d",
+      "type": "image.pushed",
+      "message": "Published 20261030.5-0464540 (sha256:05c9783c57af…)",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:57:20Z",
+      "data": {
+        "tag": "20261030.5-0464540",
+        "digest": "sha256:05c9783c57af6843789b7d07ff8448a4a91f7b3d2f63be09b560afcef87bf630"
+      }
+    },
+    {
+      "seq": 23,
+      "id": "evt_4ef26790dd",
+      "type": "manifest.promoted",
+      "message": "Manifest 8122114 promotes 20261030.5-0464540",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:57:20Z",
+      "data": {
+        "commit": "8122114f8d5d8c996a21f4c6b572c24834c5b9b3",
+        "tag": "20261030.5-0464540"
+      }
+    },
+    {
+      "seq": 24,
+      "id": "evt_dca81fef2b",
+      "type": "sync.succeeded",
+      "message": "Synced 8122114 · 20261030.5-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-10-30T21:57:20Z",
+      "data": {
+        "revision": "8122114f8d5d8c996a21f4c6b572c24834c5b9b3",
+        "tag": "20261030.5-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 25,
+      "id": "evt_6ff11645ba",
+      "type": "sync.succeeded",
+      "message": "Synced 8122114 · 20261030.5-0464540 · Healthy",
+      "actor": "auto",
+      "at": "2026-10-30T21:57:21Z",
+      "data": {
+        "revision": "8122114f8d5d8c996a21f4c6b572c24834c5b9b3",
+        "tag": "20261030.5-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 26,
+      "id": "evt_be5c04c1ac",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261030.5 succeeded · 20261030.5-0464540 · 1.60 s",
+      "actor": "demo",
+      "at": "2026-10-30T21:57:21Z",
+      "data": {
+        "build_id": "20261030.5",
+        "tag": "20261030.5-0464540",
+        "duration_ms": 1599.69
+      }
+    },
+    {
+      "seq": 27,
+      "id": "evt_3e1b3d348b",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261030.6 started (CI) for 0464540",
+      "actor": "demo",
+      "at": "2026-10-30T22:03:28Z",
+      "data": {
+        "build_id": "20261030.6",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 28,
+      "id": "evt_f348be750e",
+      "type": "image.pushed",
+      "message": "Published 20261030.6-0464540 (sha256:04650649fdee…)",
+      "actor": "pipeline",
+      "at": "2026-10-30T22:03:29Z",
+      "data": {
+        "tag": "20261030.6-0464540",
+        "digest": "sha256:04650649fdeee6ba7df204a7dacac0be0cd8fce634dc6a0c33d195e66fd74fe2"
+      }
+    },
+    {
+      "seq": 29,
+      "id": "evt_fc4cd7b22e",
+      "type": "manifest.promoted",
+      "message": "Manifest eaa2e4b promotes 20261030.6-0464540",
+      "actor": "pipeline",
+      "at": "2026-10-30T22:03:29Z",
+      "data": {
+        "commit": "eaa2e4b7f6abd6b585bfea04aab7d5a7ba84b190",
+        "tag": "20261030.6-0464540"
+      }
+    },
+    {
+      "seq": 30,
+      "id": "evt_d92b99f3a5",
+      "type": "sync.succeeded",
+      "message": "Synced eaa2e4b · 20261030.6-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-10-30T22:03:30Z",
+      "data": {
+        "revision": "eaa2e4b7f6abd6b585bfea04aab7d5a7ba84b190",
+        "tag": "20261030.6-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 31,
+      "id": "evt_92d3792908",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261030.6 succeeded · 20261030.6-0464540 · 2.09 s",
+      "actor": "demo",
+      "at": "2026-10-30T22:03:30Z",
+      "data": {
+        "build_id": "20261030.6",
+        "tag": "20261030.6-0464540",
+        "duration_ms": 2094.63
+      }
+    },
+    {
+      "seq": 32,
+      "id": "evt_98525bb851",
+      "type": "sync.succeeded",
+      "message": "Synced eaa2e4b · 20261030.6-0464540 · Healthy",
+      "actor": "manual",
+      "at": "2026-10-30T22:06:00Z",
+      "data": {
+        "revision": "eaa2e4b7f6abd6b585bfea04aab7d5a7ba84b190",
+        "tag": "20261030.6-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 33,
+      "id": "evt_545098f9db",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261031.1 started (CI) for 0464540",
+      "actor": "demo",
+      "at": "2026-10-31T09:07:18Z",
+      "data": {
+        "build_id": "20261031.1",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 34,
+      "id": "evt_c7c61aeabe",
+      "type": "image.pushed",
+      "message": "Published 20261031.1-0464540 (sha256:68a381624301…)",
+      "actor": "pipeline",
+      "at": "2026-10-31T09:07:19Z",
+      "data": {
+        "tag": "20261031.1-0464540",
+        "digest": "sha256:68a3816243018e2660d6d2ad8a74ce5809c7a3e39d320be897bcd64dae90a6ab"
+      }
+    },
+    {
+      "seq": 35,
+      "id": "evt_26e5e67311",
+      "type": "manifest.promoted",
+      "message": "Manifest 6e69ce4 promotes 20261031.1-0464540",
+      "actor": "pipeline",
+      "at": "2026-10-31T09:07:20Z",
+      "data": {
+        "commit": "6e69ce40805c05724cef7b5360687e51ae208e28",
+        "tag": "20261031.1-0464540"
+      }
+    },
+    {
+      "seq": 36,
+      "id": "evt_b384b0f174",
+      "type": "sync.succeeded",
+      "message": "Synced 6e69ce4 · 20261031.1-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-10-31T09:07:20Z",
+      "data": {
+        "revision": "6e69ce40805c05724cef7b5360687e51ae208e28",
+        "tag": "20261031.1-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 37,
+      "id": "evt_0594aca619",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261031.1 succeeded · 20261031.1-0464540 · 3.44 s",
+      "actor": "demo",
+      "at": "2026-10-31T09:07:21Z",
+      "data": {
+        "build_id": "20261031.1",
+        "tag": "20261031.1-0464540",
+        "duration_ms": 3439.25
+      }
+    },
+    {
+      "seq": 38,
+      "id": "evt_09078bff96",
+      "type": "rollback",
+      "message": "Restored 20261030.6-0464540 from eaa2e4b",
+      "actor": "operator",
+      "at": "2026-10-31T09:20:40Z",
+      "data": {
+        "changed": true,
+        "commit": "b1880035565e127cbe2598e2989edec304c5be9f",
+        "short_commit": "b188003",
+        "restored_from": "eaa2e4b7f6abd6b585bfea04aab7d5a7ba84b190",
+        "previous_image": "registry.deployflow.local/portfolio:20261031.1-0464540",
+        "image": "registry.deployflow.local/portfolio:20261030.6-0464540",
+        "tag": "20261030.6-0464540"
+      }
+    },
+    {
+      "seq": 39,
+      "id": "evt_91e5b0d584",
+      "type": "sync.succeeded",
+      "message": "Synced b188003 · 20261030.6-0464540 · Healthy",
+      "actor": "rollback",
+      "at": "2026-10-31T09:20:41Z",
+      "data": {
+        "revision": "b1880035565e127cbe2598e2989edec304c5be9f",
+        "tag": "20261030.6-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 40,
+      "id": "evt_cd1ef4bcd7",
+      "type": "drift.injected",
+      "message": "Scaled Deployment/portfolio-web to 5 replicas out of band",
+      "actor": "operator",
+      "at": "2026-10-31T09:21:00Z",
+      "data": {}
+    },
+    {
+      "seq": 41,
+      "id": "evt_fe9bfdee4f",
+      "type": "drift.detected",
+      "message": "Drift: desired 2 replicas, live 5",
+      "actor": "reconciler",
+      "at": "2026-10-31T09:21:02Z",
+      "data": {}
+    },
+    {
+      "seq": 42,
+      "id": "evt_439749f7a8",
+      "type": "sync.succeeded",
+      "message": "Synced b188003 · 20261030.6-0464540 · Healthy",
+      "actor": "auto",
+      "at": "2026-10-31T09:21:03Z",
+      "data": {
+        "revision": "b1880035565e127cbe2598e2989edec304c5be9f",
+        "tag": "20261030.6-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 43,
+      "id": "evt_806b146cfd",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261102.1 started (CI) for 0464540",
+      "actor": "demo",
+      "at": "2026-11-02T19:13:54Z",
+      "data": {
+        "build_id": "20261102.1",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 44,
+      "id": "evt_705f8ab399",
+      "type": "image.pushed",
+      "message": "Published 20261102.1-0464540 (sha256:547f729d524c…)",
+      "actor": "pipeline",
+      "at": "2026-11-02T19:13:54Z",
+      "data": {
+        "tag": "20261102.1-0464540",
+        "digest": "sha256:547f729d524caae24f832790f07ea21122cdec7b372fd545e0319e10b3f452d3"
+      }
+    },
+    {
+      "seq": 45,
+      "id": "evt_f2603cc415",
+      "type": "manifest.promoted",
+      "message": "Manifest a4f3885 promotes 20261102.1-0464540",
+      "actor": "pipeline",
+      "at": "2026-11-02T19:13:55Z",
+      "data": {
+        "commit": "a4f3885c9af875102d319058381a1998e1226b9c",
+        "tag": "20261102.1-0464540"
+      }
+    },
+    {
+      "seq": 46,
+      "id": "evt_8dcafa4d8d",
+      "type": "sync.succeeded",
+      "message": "Synced a4f3885 · 20261102.1-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-11-02T19:13:55Z",
+      "data": {
+        "revision": "a4f3885c9af875102d319058381a1998e1226b9c",
+        "tag": "20261102.1-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 47,
+      "id": "evt_916409dcbf",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261102.1 succeeded · 20261102.1-0464540 · 2.20 s",
+      "actor": "demo",
+      "at": "2026-11-02T19:13:56Z",
+      "data": {
+        "build_id": "20261102.1",
+        "tag": "20261102.1-0464540",
+        "duration_ms": 2195.73
+      }
+    },
+    {
+      "seq": 48,
+      "id": "evt_5b572f91b1",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261215.1 started (CI) for 0464540",
+      "actor": "demo",
+      "at": "2026-12-15T22:02:37Z",
+      "data": {
+        "build_id": "20261215.1",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 49,
+      "id": "evt_68dbb8fd10",
+      "type": "image.pushed",
+      "message": "Published 20261215.1-0464540 (sha256:030adff991b5…)",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:02:38Z",
+      "data": {
+        "tag": "20261215.1-0464540",
+        "digest": "sha256:030adff991b5cb6cc1124ce905274a6a6e3f0d9a44432085a615e45fd2ae48c5"
+      }
+    },
+    {
+      "seq": 50,
+      "id": "evt_d3264fbcc2",
+      "type": "manifest.promoted",
+      "message": "Manifest 67d89d0 promotes 20261215.1-0464540",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:02:39Z",
+      "data": {
+        "commit": "67d89d08886fcfeb48fe721fa1935c2182874c0a",
+        "tag": "20261215.1-0464540"
+      }
+    },
+    {
+      "seq": 51,
+      "id": "evt_e5a4fbc809",
+      "type": "sync.succeeded",
+      "message": "Synced 67d89d0 · 20261215.1-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:02:39Z",
+      "data": {
+        "revision": "67d89d08886fcfeb48fe721fa1935c2182874c0a",
+        "tag": "20261215.1-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 52,
+      "id": "evt_02fd6e3535",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261215.1 succeeded · 20261215.1-0464540 · 3.37 s",
+      "actor": "demo",
+      "at": "2026-12-15T22:02:40Z",
+      "data": {
+        "build_id": "20261215.1",
+        "tag": "20261215.1-0464540",
+        "duration_ms": 3365.14
+      }
+    },
+    {
+      "seq": 53,
+      "id": "evt_5bc343a22f",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261215.2 started (CI) for 0464540",
+      "actor": "demo",
+      "at": "2026-12-15T22:03:25Z",
+      "data": {
+        "build_id": "20261215.2",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 54,
+      "id": "evt_9d2f507174",
+      "type": "image.pushed",
+      "message": "Published 20261215.2-0464540 (sha256:df66db865d80…)",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:03:25Z",
+      "data": {
+        "tag": "20261215.2-0464540",
+        "digest": "sha256:df66db865d80c45cc9ddb7be34b6dd1c93936441bc64c86f72474d8ab6aa53a0"
+      }
+    },
+    {
+      "seq": 55,
+      "id": "evt_703de858c9",
+      "type": "manifest.promoted",
+      "message": "Manifest 8186639 promotes 20261215.2-0464540",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:03:26Z",
+      "data": {
+        "commit": "8186639cb06f80d12d9a303c296aad6ca8c62211",
+        "tag": "20261215.2-0464540"
+      }
+    },
+    {
+      "seq": 56,
+      "id": "evt_00d1188d64",
+      "type": "sync.succeeded",
+      "message": "Synced 8186639 · 20261215.2-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:03:26Z",
+      "data": {
+        "revision": "8186639cb06f80d12d9a303c296aad6ca8c62211",
+        "tag": "20261215.2-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 57,
+      "id": "evt_fc59270f0d",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261215.2 succeeded · 20261215.2-0464540 · 2.42 s",
+      "actor": "demo",
+      "at": "2026-12-15T22:03:27Z",
+      "data": {
+        "build_id": "20261215.2",
+        "tag": "20261215.2-0464540",
+        "duration_ms": 2416.7
+      }
+    },
+    {
+      "seq": 58,
+      "id": "evt_06ad8d6559",
+      "type": "pipeline.started",
+      "message": "Pipeline 20261215.3 started (CI) for 0464540",
+      "actor": "dashboard",
+      "at": "2026-12-15T22:07:12Z",
+      "data": {
+        "build_id": "20261215.3",
+        "mode": "ci",
+        "sha": "0464540e5cf34c982c79e2b0987466dfdac5ffc6"
+      }
+    },
+    {
+      "seq": 59,
+      "id": "evt_febc3de8ca",
+      "type": "image.pushed",
+      "message": "Published 20261215.3-0464540 (sha256:8e08eb001c22…)",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:07:12Z",
+      "data": {
+        "tag": "20261215.3-0464540",
+        "digest": "sha256:8e08eb001c228004cf65d9d297e4b4cfc7d5f3a17b65fb83710456dc4417f559"
+      }
+    },
+    {
+      "seq": 60,
+      "id": "evt_dd41dfca47",
+      "type": "manifest.promoted",
+      "message": "Manifest 9e7bc41 promotes 20261215.3-0464540",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:07:13Z",
+      "data": {
+        "commit": "9e7bc41094a5b99e1b231450c1da9b592cedfbf0",
+        "tag": "20261215.3-0464540"
+      }
+    },
+    {
+      "seq": 61,
+      "id": "evt_c68396e3bd",
+      "type": "sync.succeeded",
+      "message": "Synced 9e7bc41 · 20261215.3-0464540 · Healthy",
+      "actor": "pipeline",
+      "at": "2026-12-15T22:07:13Z",
+      "data": {
+        "revision": "9e7bc41094a5b99e1b231450c1da9b592cedfbf0",
+        "tag": "20261215.3-0464540",
+        "health": "Healthy"
+      }
+    },
+    {
+      "seq": 62,
+      "id": "evt_779672702a",
+      "type": "pipeline.succeeded",
+      "message": "Pipeline 20261215.3 succeeded · 20261215.3-0464540 · 2.96 s",
+      "actor": "dashboard",
+      "at": "2026-12-15T22:07:14Z",
+      "data": {
+        "build_id": "20261215.3",
+        "tag": "20261215.3-0464540",
+        "duration_ms": 2958.41
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+# ---------------------------------------------------------------------------
+# DeployFlow · Azure Pipelines
+#
+# Validate -> image -> scan -> push -> promote. The pipeline never talks to
+# the cluster: ArgoCD reconciles the manifest commit on its own.
+# ---------------------------------------------------------------------------
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    exclude:
+      - docs/*
+      - README.md
+
+pr:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  pythonVersion: "3.12"
+  acrServiceConnection: "deployflow-acr"
+  acrName: "acrdeployflowdev"
+  imageRepository: "portfolio"
+  imageTag: "$(Build.BuildId)-$(Build.SourceVersion)"
+  manifestRepo: "https://dev.azure.com/anjali-dewangan/portfolio-manifests/_git/portfolio-manifests"
+
+stages:
+  # -------------------------------------------------------------------------
+  - stage: Validate
+    displayName: Build and validate
+    jobs:
+      - job: Build
+        displayName: Site, tests and gates
+        steps:
+          - checkout: self
+            fetchDepth: 1
+
+          - task: UsePythonVersion@0
+            inputs:
+              versionSpec: $(pythonVersion)
+              addToPath: true
+
+          - script: |
+              python -m pip install --upgrade pip
+              python -m pip install -e ".[dev]"
+            displayName: Install Python dependencies
+
+          - script: python -m deployflow build --output dist
+            displayName: Build static portfolio
+
+          - script: python -m pytest -q
+            displayName: Run Python test suite
+
+          - script: python -m deployflow validate --site dist
+            displayName: Run validation gates (HTML, NGINX, Docker, K8s, Terraform, secrets)
+
+          - publish: dist
+            artifact: site
+            displayName: Publish site artifact
+
+  # -------------------------------------------------------------------------
+  - stage: Image
+    displayName: Build and scan image
+    dependsOn: Validate
+    condition: and(succeeded(), ne(variables['Build.Reason'], 'PullRequest'))
+    jobs:
+      - job: Publish
+        displayName: Immutable image
+        steps:
+          - checkout: self
+            fetchDepth: 1
+
+          - task: Docker@2
+            displayName: Login to Azure Container Registry
+            inputs:
+              command: login
+              containerRegistry: $(acrServiceConnection)
+
+          - task: Docker@2
+            displayName: Build immutable image (not yet pushed)
+            inputs:
+              command: build
+              containerRegistry: $(acrServiceConnection)
+              repository: $(imageRepository)
+              dockerfile: deploy/docker/Dockerfile
+              buildContext: .
+              tags: |
+                $(imageTag)
+
+          - script: |
+              docker run --rm \
+                --volume /var/run/docker.sock:/var/run/docker.sock \
+                aquasec/trivy:0.56.2 image \
+                --exit-code 1 \
+                --ignore-unfixed \
+                --severity HIGH,CRITICAL \
+                --no-progress \
+                $(acrName).azurecr.io/$(imageRepository):$(imageTag)
+            displayName: Vulnerability scan (Trivy, fail before push)
+
+          - task: Docker@2
+            displayName: Push scanned image to ACR
+            inputs:
+              command: push
+              containerRegistry: $(acrServiceConnection)
+              repository: $(imageRepository)
+              tags: |
+                $(imageTag)
+
+  # -------------------------------------------------------------------------
+  - stage: Promote
+    displayName: Promote manifest
+    dependsOn: Image
+    condition: succeeded()
+    jobs:
+      - job: GitOps
+        displayName: Commit image tag to manifest repository
+        steps:
+          - checkout: self
+            persistCredentials: true
+
+          - script: |
+              git -c http.extraheader="AUTHORIZATION: bearer $(System.AccessToken)" \
+                clone --depth 1 "$(manifestRepo)" manifest-repo
+            displayName: Clone manifest repository
+
+          - script: |
+              python scripts/promote_manifest.py \
+                --manifest-dir manifest-repo/apps/portfolio \
+                --registry "$(acrName).azurecr.io" \
+                --repository "$(imageRepository)" \
+                --tag "$(imageTag)" \
+                --source-sha "$(Build.SourceVersion)" \
+                --build-id "$(Build.BuildId)"
+            displayName: Update image tag
+
+          - script: |
+              git -C manifest-repo -c http.extraheader="AUTHORIZATION: bearer $(System.AccessToken)" \
+                push origin HEAD:main
+            displayName: Push manifest commit (ArgoCD auto-syncs)

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# DeployFlow runtime state (local registry, simulated cluster, releases)
+.deployflow/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.tfvars
+!*.tfvars.example
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl.local
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

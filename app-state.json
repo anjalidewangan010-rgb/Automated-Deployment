@@ -1,0 +1,9 @@
+{
+  "last_synced_revision": "9e7bc41094a5b99e1b231450c1da9b592cedfbf0",
+  "last_synced_at": "2026-12-15T22:07:13Z",
+  "last_image_tag": "20261215.3-0464540",
+  "last_image_digest": "sha256:8e08eb001c228004cf65d9d297e4b4cfc7d5f3a17b65fb83710456dc4417f559",
+  "last_sync_status": "success",
+  "last_message": "Applied 5 resources at 9e7bc41",
+  "active_release": "C:\\Users\\Ansal Sharma\\Documents\\Automated Deployment\\.deployflow\\releases\\20261215.3-0464540"
+}
