@@ -9,7 +9,9 @@ commit ──► Build ──► Validate ──► Image ──► Scan ──�
                                                                   │
                                                                   └── Git commit in the manifest repo
 ```
-
+Student Name: Anjali Dewangan . B.Tech Computer Science and Engineering . 7th semester
+Institute: Bhilai Institute of Technology, Raipur (CSVTU, Bhilai).
+Linkdin: https://www.linkedin.com/in/anjali-dewangan-203924266?utm_source=share_via&utm_content=profile&utm_medium=member_android
 ---
 
 ## Why this project is unusual
